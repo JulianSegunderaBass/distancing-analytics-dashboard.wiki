@@ -1,6 +1,4 @@
-### Records are stored in a MongoDB NoSQL instance
-
-This instance holds two collections for the recently submitted data and older, archived data respectively. They both share the same property structure but are kept in separate collections so they may be divided and displayed separately on the UI. 
+Records are stored in a MongoDB NoSQL instance. This instance holds two collections for the recently submitted data and older, archived data respectively. They both share the same property structure but are kept in separate collections so they may be divided and displayed separately on the UI. 
 
 Below are snippets of the models showing these two record types and properties. Note that the unique ID property is generated in MongoDB and isn't included in these models.
 
