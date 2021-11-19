@@ -43,4 +43,4 @@ const OldDataSchema = new mongoose.Schema({
     }
 });
 ```
-
+In the event users try to interact with data not following these Mongoose schemas, an error message is displayed on the UI.
